@@ -6,4 +6,3 @@ print("Hello World")
 x = 2
 print(f"Lucky number: {x}")
 ```
-🐕‍🦺 🐕‍🦺  
