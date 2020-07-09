@@ -1,8 +1,6 @@
 Welcome to the training wiki!
 
+Code block example in Python:
 ```python
 print("Hello World")
-
-x = 2
-print(f"Lucky number: {x}")
 ```
